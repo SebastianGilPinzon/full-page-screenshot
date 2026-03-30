@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full Page Screenshot</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Full Page Screenshot</h1>
+    <p class="subtitle">Capture entire pages with auto-scroll</p>
+
+    <div class="options">
+      <label>
+        <span>Format</span>
+        <select id="format">
+          <option value="png">PNG</option>
+          <option value="jpeg">JPEG</option>
+        </select>
+      </label>
+
+      <label>
+        <span>JPEG Quality</span>
+        <input type="range" id="quality" min="10" max="100" value="92" step="1">
+        <span id="quality-value">92%</span>
+      </label>
+
+      <label>
+        <span>Scroll delay (ms)</span>
+        <input type="number" id="scroll-delay" min="100" max="3000" value="300" step="50">
+      </label>
+    </div>
+
+    <button id="capture-btn" class="capture-btn">Capture Full Page</button>
+
+    <div id="status" class="status hidden">
+      <div class="progress-bar">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+      <p id="status-text">Preparing...</p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
